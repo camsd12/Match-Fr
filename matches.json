@@ -21,7 +21,7 @@
     "homeIcon": "https://crests.football-data.org/511.png",
     "awayIcon": "https://crests.football-data.org/524.png",
     "utc": "2026-12-04T19:45:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "tv": "Ligue 1+",
     "source": "football-data.org"
   },
@@ -34,7 +34,7 @@
     "homeIcon": "https://crests.football-data.org/103.png",
     "awayIcon": "https://crests.football-data.org/100.png",
     "utc": "2026-12-04T19:45:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "tv": "DAZN",
     "source": "football-data.org"
   },
@@ -47,7 +47,7 @@
     "homeIcon": "https://crests.football-data.org/263.png",
     "awayIcon": "https://crests.football-data.org/80.png",
     "utc": "2026-12-04T20:00:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "tv": "DAZN / Disney+",
     "source": "football-data.org"
   },
