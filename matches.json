@@ -21,7 +21,7 @@
     "homeIcon": "https://crests.football-data.org/559.png",
     "awayIcon": "https://crests.football-data.org/5335.png",
     "utc": "2026-12-19T13:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "DAZN / Disney+",
     "source": "football-data.org"
   },
@@ -34,7 +34,7 @@
     "homeIcon": "https://crests.football-data.org/471.png",
     "awayIcon": "https://crests.football-data.org/112.png",
     "utc": "2026-12-19T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "DAZN",
     "source": "football-data.org"
   },
@@ -47,7 +47,7 @@
     "homeIcon": "https://crests.football-data.org/719.png",
     "awayIcon": "https://crests.football-data.org/7.png",
     "utc": "2026-12-19T14:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "beIN SPORTS",
     "source": "football-data.org"
   },
@@ -60,7 +60,7 @@
     "homeIcon": "https://crests.football-data.org/3.png",
     "awayIcon": "https://crests.football-data.org/19.png",
     "utc": "2026-12-19T14:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "beIN SPORTS",
     "source": "football-data.org"
   },
@@ -73,7 +73,7 @@
     "homeIcon": "https://crests.football-data.org/15.png",
     "awayIcon": "https://crests.football-data.org/1.png",
     "utc": "2026-12-19T14:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "beIN SPORTS",
     "source": "football-data.org"
   },
@@ -86,7 +86,7 @@
     "homeIcon": "https://crests.football-data.org/16.png",
     "awayIcon": "https://crests.football-data.org/29.png",
     "utc": "2026-12-19T14:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "beIN SPORTS",
     "source": "football-data.org"
   },
@@ -138,7 +138,7 @@
     "homeIcon": "https://crests.football-data.org/95.png",
     "awayIcon": "https://crests.football-data.org/80.png",
     "utc": "2026-12-19T15:15:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "tv": "DAZN / Disney+",
     "source": "football-data.org"
   },
