@@ -8,7 +8,7 @@
     "homeIcon": "https://crests.football-data.org/99.png",
     "awayIcon": "https://crests.football-data.org/103.png",
     "utc": "2026-12-20T11:30:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "tv": "DAZN",
     "source": "football-data.org"
   },
