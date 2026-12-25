@@ -2325,5 +2325,31 @@
     "status": "scheduled",
     "tv": "NBA League Pass",
     "source": "BALLDONTLIE"
+  },
+  {
+    "id": "fd-565908",
+    "sport": "Football",
+    "comp": "Bundesliga",
+    "home": "Dortmund",
+    "away": "Mainz",
+    "homeIcon": "https://crests.football-data.org/4.png",
+    "awayIcon": "https://crests.football-data.org/15.png",
+    "utc": "2027-01-08T19:30:00Z",
+    "status": "TIMED",
+    "tv": "beIN SPORTS",
+    "source": "football-data.org"
+  },
+  {
+    "id": "fd-564809",
+    "sport": "Football",
+    "comp": "Liga",
+    "home": "Elche",
+    "away": "Getafe",
+    "homeIcon": "https://crests.football-data.org/285.png",
+    "awayIcon": "https://crests.football-data.org/82.png",
+    "utc": "2027-01-08T20:00:00Z",
+    "status": "TIMED",
+    "tv": "DAZN / Disney+",
+    "source": "football-data.org"
   }
 ]
