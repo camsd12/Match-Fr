@@ -8,7 +8,7 @@
     "homeIcon": "https://crests.football-data.org/63.png",
     "awayIcon": "https://crests.football-data.org/57.png",
     "utc": "2026-12-30T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -21,7 +21,7 @@
     "homeIcon": "https://crests.football-data.org/1076.png",
     "awayIcon": "https://crests.football-data.org/402.png",
     "utc": "2026-12-30T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -34,7 +34,7 @@
     "homeIcon": "https://crests.football-data.org/67.png",
     "awayIcon": "https://crests.football-data.org/351.png",
     "utc": "2026-12-30T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -47,7 +47,7 @@
     "homeIcon": "https://crests.football-data.org/66.png",
     "awayIcon": "https://crests.football-data.org/71.png",
     "utc": "2026-12-30T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -60,7 +60,7 @@
     "homeIcon": "https://crests.football-data.org/354.png",
     "awayIcon": "https://crests.football-data.org/bournemouth.png",
     "utc": "2026-12-30T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -73,7 +73,7 @@
     "homeIcon": "https://crests.football-data.org/58.png",
     "awayIcon": "https://crests.football-data.org/64.png",
     "utc": "2026-12-30T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
@@ -86,7 +86,7 @@
     "homeIcon": "https://crests.football-data.org/349.png",
     "awayIcon": "https://crests.football-data.org/61.png",
     "utc": "2026-12-30T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "tv": "CANAL+",
     "source": "football-data.org"
   },
